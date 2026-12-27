@@ -26,6 +26,12 @@ As a highly skilled Front-End Developer, I excel in crafting cutting-edge web ap
 ![Adobe Illustrator](https://img.shields.io/badge/Adobe%20Illustrator-FFFFFF?style=for-the-badge&logo=adobe%20illustrator&logoColor=black&background=000000)
 ![Python](https://img.shields.io/badge/Python-FFFFFF?style=for-the-badge&logo=python&logoColor=black&background=000000)
 
+## 🏅 Open Source Badges
+
+<a href="https://www.holopin.io/userbadge/cmy6glvk80001jm081vi688pa"><img src="https://assets.holopin.io/eyJidWNrZXQiOiJob2xvcGluLWFzc2V0cyIsImtleSI6ImFzc2V0cy9jbXdleXljbGcwMDAwbDIwODBoZTRmNWUzIiwiZWRpdHMiOnsicm90YXRlIjpudWxsfX0=" alt="Advent of Workflow 2026 badge issued by Diagrid" width="112"></a>
+
+[Advent of Workflow 2026](https://www.holopin.io/userbadge/cmy6glvk80001jm081vi688pa) · Diagrid · [12/12 challenges passed](https://github.com/diagrid-labs/advent-of-workflow-leaderboard/issues?q=is%3Aissue+author%3ABashar-Omar+label%3Apass)
+
 ## 🌐 Contact Me
 - 📧 [Gmail](mailto:bashar.omar.fd@gmail.com)
 - 🔗 [LinkedIn](https://linkedin.com/in/bashar-omar)
